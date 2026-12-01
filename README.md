@@ -6,7 +6,7 @@ A little pixel cat who lives on your Windows desktop.
 
 1. Go to [Releases](../../releases/latest) and download **Caramel.exe**.
 2. Double-click it, and Caramel drops onto your taskbar.
-3. To start her with Windows: press `Win+R`, type `shell:startup`, and put a shortcut to Caramel.exe there.
+3. The first time, she asks if she should start with Windows. Say yes and she'll always be there. You can change it later from her tray icon.
 
 If SmartScreen warns you: **More info → Run anyway**.
 
