@@ -11,7 +11,10 @@ A little pixel cat who lives on your Windows desktop.
 If SmartScreen warns you: **More info → Run anyway**.
 
 ## What she does
-
-- Click her for hearts, double-click to make her nap, drag her around
+- Click her for hearts, a soft purr, and sometimes a little note 💌
+- Double-click to make her nap, drag her around and drop her
 - She wanders, plays, sleeps on your taskbar and sometimes chases your mouse
-- Quit any time from her tray icon
+- When you type for a while, she comes over and watches you work
+- When you step away, she naps until you're back
+- On the first start of the day, she says good morning ☀️
+- Her tray icon has **Start with Windows**, **Purr sounds** on/off, and quit
